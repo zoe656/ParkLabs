@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Park Labs - Build Your Own Website in Minutes</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#000;color:#fff}
+a{text-decoration:none}
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:auto}
+.logo{font-size:26px;font-weight:900}.logo span{color:#7C3AED}
+.btn{background:#7C3AED;color:#fff;padding:12px 22px;border-radius:10px;font-weight:900;display:inline-block;border:none;cursor:pointer}
+.btn-white{background:#fff;color:#000}
+.btn-gold{background:#FFD700;color:#000}
+.hero{text-align:center;padding:50px 20px}
+.hero h1{font-size:42px;line-height:1.2}.hero h1 span{color:#7C3AED}
+.hero p{color:#ccc;max-width:700px;margin:15px auto}
+.offer{background:#FFD700;color:#000;text-align:center;padding:25px 20px}
+.offer h2{font-size:24px}
+.builder{background:#fff;color:#000;padding:40px 20px}
+.wrap{max-width:1100px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:25px}
+@media(max-width:800px){.wrap{grid-template-columns:1fr}.hero h1{font-size:32px}}
+label{font-weight:900;font-size:14px;display:block;margin:15px 0 5px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;font-size:15px}
+.templates{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.tpl{border:2px solid #eee;border-radius:12px;padding:12px;text-align:center;cursor:pointer;font-size:13px;font-weight:bold}
+.tpl.active{border-color:#7C3AED;background:#F5F0FF}
+.tpl img{width:100%;height:70px;object-fit:cover;border-radius:8px}
+.colors{display:flex;gap:10px}
+.color{width:40px;height:40px;border-radius:50%;cursor:pointer;border:3px solid transparent}
+.color.active{border-color:#000}
+.preview{border:2px solid #7C3AED;border-radius:16px;overflow:hidden;background:#fff;position:sticky;top:20px}
+.preview-head{padding:20px;text-align:center;color:#fff}
+.preview-head h2{font-size:26px}
+.preview-body{padding:20px;text-align:center;color:#333}
+.preview-body img{width:100%;height:180px;object-fit:cover;border-radius:12px}
+.section{padding:50px 20px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1100px;margin:25px auto}
+@media(max-width:800px){.grid{grid-template-columns:1fr}}
+.card{background:#111;border:1px solid #333;border-radius:16px;padding:22px;text-align:left}
+.card h3{margin-bottom:8px}.card p{color:#ccc;font-size:14px}
+.white{background:#fff;color:#000}.white p{color:#555}
+.price{background:#f9f9f9;border:1px solid #ddd;border-radius:16px;padding:25px}
+.price-featured{border:3px solid #7C3AED}
+.policy{background:#f9f9f9;border:1px solid #ddd;border-radius:12px;padding:20px;text-align:left;max-width:900px;margin:15px auto;color:#444;font-size:14px;line-height:1.7}
+footer{background:#111;padding:40px 20px;text-align:center;color:#ccc}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="logo">Park <span>Labs</span></div><div><a href="#builder" style="color:#fff;margin:0 10px">Builder</a><a href="#pricing" style="color:#fff;margin:0 10px">Pricing</a></div><a href="#builder" class="btn">Start Free</a></div>
+
+<div class="hero">
+<p style="background:#FFD700;color:#000;display:inline-block;padding:6px 14px;border-radius:20px;font-weight:900;font-size:13px">★ TRUSTED BY 1000+ SMALL BUSINESSES IN USA</p>
+<h1 style="margin:15px 0">BUILD YOUR WEBSITE.<br>YOUR WAY. <span>TODAY.</span></h1>
+<p>No code. No designer. No waiting. YOU build it yourself on Park Labs in 30 minutes.</p>
+<a href="#builder" class="btn">Start Building Free →</a>
+<a href="#pricing" class="btn btn-white">See Pricing</a>
+<p style="color:#888;font-size:13px;margin-top:12px">Free Starter • No Credit Card Needed • Cancel Anytime</p>
+</div>
+
+<div class="offer">
+<h2>🎁 THIS MONTH: GET 300 FREE CREDIT POINTS</h2>
+<p style="font-weight:bold;margin:8px 0">Sign up now and get 300 Free Credit Points in your Park Labs account. Use for templates & premium features.</p>
+<p style="font-size:13px">Credit Points are not cash • No cash value • Cannot be withdrawn • New customers only • Expires end of this month</p>
+<a href="#builder" class="btn" style="background:#000;margin-top:10px">Claim My 300 Free Credit Points →</a>
+</div>
+
+<!-- BUILDER - CUSTOMER BUILDS OWN WEBSITE -->
+<div class="builder" id="builder">
+<div style="text-align:center"><h2 style="font-size:32px">Try The Builder Now — Build Your Website Yourself 👇</h2><p style="color:#555">Step 1: Pick Template → Step 2: Type Your Details → Step 3: See Live Preview → Step 4: Publish</p></div>
+<div class="wrap" style="margin-top:25px">
+
+<div>
+<label>1. Choose Your Business Template</label>
+<div class="templates" id="tplList"></div>
+
+<label>2. Your Business Name</label>
+<input id="bizName" placeholder="e.g. Sharma Salon" value="My Beautiful Business" oninput="updatePreview()">
+
+<label>3. Your Tagline / What You Do</label>
+<input id="tagline" placeholder="e.g. Best Haircut in Town" value="We make customers happy every day" oninput="updatePreview()">
+
+<label>4. Your City</label>
+<input id="city" placeholder="e.g. New York" value="New York" oninput="updatePreview()">
+
+<label>5. Your WhatsApp Number</label>
+<input id="phone" placeholder="e.g. +1 1234567890" value="+1 1234567890" oninput="updatePreview()">
+
+<label>6. Pick Your Website Colour</label>
+<div class="colors">
+<div class="color active" style="background:#7C3AED" onclick="setColor('#7C3AED',this)"></div>
+<div class="color" style="background:#E91E63" onclick="setColor('#E91E63',this)"></div>
+<div class="color" style="background:#009688" onclick="setColor('#009688',this)"></div>
+<div class="color" style="background:#FF9800" onclick="setColor('#FF9800',this)"></div>
+<div class="color" style="background:#000000" onclick="setColor('#000000',this)"></div>
+</div>
+
+<label>7. About Your Business</label>
+<textarea id="about" rows="3" oninput="updatePreview()">Welcome! We love our customers and give best quality service at best price. Visit us today!</textarea>
+
+<button class="btn" style="width:100%;margin-top:20px;font-size:18px" onclick="publishSite()">🚀 Publish My Website →</button>
+<p id="publishMsg" style="color:green;font-weight:bold;text-align:center;margin-top:10px"></p>
+<p style="text-align:center;color:#777;font-size:13px;margin-top:10px">Free preview. To publish live, choose Pro $12/mo or Yearly $590 below.</p>
+</div>
+
+<div>
+<p style="text-align:center;font-weight:900;margin-bottom:10px">🔴 LIVE PREVIEW — This is how YOUR website will look</p>
+<div class="preview">
+<div class="preview-head" id="prevHead"><h2 id="prevName">My Beautiful Business</h2><p id="prevTag">We make customers happy every day</p></div>
+<div class="preview-body">
+<img id="prevImg" src="salon.jpg">
+<h3 id="prevBiz" style="color:#000;margin:12px 0">Welcome to My Beautiful Business</h3>
+<p id="prevAbout">Welcome! We love our customers and give best quality service at best price. Visit us today!</p>
+<p style="margin:12px 0">📍 <span id="prevCity">New York</span> • 📞 <span id="prevPhone">+1 1234567890</span></p>
+<a class="btn" id="prevBtn" href="#" onclick="return false">Book / Order on WhatsApp →</a>
+<p style="font-size:12px;color:#888;margin-top:10px">Made with Park Labs • Build Your Own Website</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="section">
+<h2>Why Customers Build On Park Labs?</h2>
+<div class="grid">
+<div class="card"><h3>01. YOU Build — No Code Needed</h3><p>If you can use a phone, you can build it. Drag, type, publish. No developer needed.</p></div>
+<div class="card"><h3>02. 15 Premium Templates</h3><p>Real Estate, Dentist, Salon, Boutique, Cafe, Restaurant, Yoga, Meditation, Music, Dance, Home Food + more.</p></div>
+<div class="card"><h3>03. 300 Free Credit Points</h3><p>Get 300 Free Credit Points to try premium features. Credit Points are not cash. No cash value.</p></div>
+<div class="card"><h3>04. Yearly Plan — $590 / Year</h3><p>One price for full year. All features + Priority support + Free updates.</p></div>
+<div class="card"><h3>05. Founder Review — Leena Checks</h3><p>Leena personally reviews YOUR website before you go live. Design ✓ Mobile ✓ Ready ✓</p></div>
+<div class="card"><h3>06. Publish In 30 Minutes</h3><p>Build yourself, preview live, publish fast. Looks perfect on mobile.</p></div>
+</div>
+</div>
+
+<div class="section white" id="pricing">
+<h2>Simple Pricing. Membership.</h2><p>Start free. Upgrade when ready to publish.</p>
+<div style="display:flex;gap:15px;justify-content:center;flex-wrap:wrap;max-width:1100px;margin:25px auto">
+<div class="price" style="width:230px"><h3>Starter - FREE</h3><p>Build website<br>Try all 15 templates<br>Preview live</p><p style="background:#FFF3CD;padding:8px;border-radius:8px;font-weight:bold;font-size:13px">🎁 300 FREE Credit Points</p><a href="#builder" class="btn">Start Free</a></div>
+<div class="price price-featured" style="width:230px"><h3>Pro - $12 / Month</h3><p>Publish website<br>Custom design<br>Connect domain<br>Remove Park Labs branding</p><p style="background:#FFF3CD;padding:8px;border-radius:8px;font-weight:bold;font-size:13px">🎁 300 FREE Credit Points</p><a href="#builder" class="btn" style="background:#000">Start Pro →</a><p><b style="color:#7C3AED">MOST POPULAR</b></p></div>
+<div class="price" style="width:230px"><h3>Business - $29 / Month</h3><p>Everything in Pro<br>Online Store + Payments<br>Priority Support</p><p style="background:#FFF3CD;padding:8px;border-radius:8px;font-weight:bold;font-size:13px">🎁 300 FREE Credit Points</p><a href="#builder" class="btn">Start Business</a></div>
+<div class="price" style="width:230px;background:#000;color:#fff"><h3 style="color:#fff">YEARLY - $590 / Year</h3><p>Everything in Business<br>Full Year Access<br>1 Year Premium Support<br>Free Domain Help</p><p style="background:#FFF3CD;color:#000;padding:8px;border-radius:8px;font-weight:bold;font-size:13px">🎁 300 FREE Credit Points</p><a href="#builder" class="btn">Get Yearly $590 →</a><p><b style="color:#FFD700">BEST VALUE • SAVE $258</b></p></div>
+</div>
+
+<div style="background:#7C3AED;color:#fff;border-radius:16px;padding:30px;max-width:900px;margin:20px auto">
+<p style="color:#FFD700;font-weight:900">⭐ UNIQUE ADDON - ONLY ON PARK LABS</p>
+<h2 style="color:#fff">Leena Will Personally Review YOUR Website Before You Publish</h2>
+<p>Wix, Shopify give you a robot. Park Labs gives you a human — the Founder herself.</p>
+<div style="background:#000;border-radius:12px;padding:20px;margin-top:15px"><h3>Founder Review Addon - Only $49 One-Time</h3><p style="color:#ccc">Personal video review + 5 fixes + 300 Free Credit Points.</p><a href="#builder" class="btn btn-white">Add Founder Review - $49 →</a><p style="color:#888;font-size:13px;margin-top:8px">Only 20 reviews per month — Leena reviews personally.</p></div>
+</div>
+
+<h3>Pay Safely With Any Card</h3><p>Debit Card, Credit Card (Visa, Mastercard, RuPay, Amex), UPI, Net Banking, PayPal.</p>
+<div style="margin-top:12px"><span style="background:#003087;color:#fff;padding:12px 18px;border-radius:8px;display:inline-block;margin:5px;font-weight:900">PayPal</span><span style="background:#635BFF;color:#fff;padding:12px 18px;border-radius:8px;display:inline-block;margin:5px;font-weight:900">Stripe - Card</span><span style="background:#0A2540;color:#fff;padding:12px 18px;border-radius:8px;display:inline-block;margin:5px;font-weight:900">Cashfree - Card / UPI</span><span style="background:#072654;color:#fff;padding:12px 18px;border-radius:8px;display:inline-block;margin:5px;font-weight:900">Razorpay - Card / UPI</span></div>
+</div>
+
+<div class="section">
+<h2>Meet Your Founder</h2>
+<img src="founder.jpg" style="width:170px;height:170px;border-radius:50%;object-fit:cover;border:4px solid #7C3AED">
+<h3 style="margin-top:12px">Leena Deokar</h3>
+<p style="color:#ccc;max-width:650px;margin:12px auto">Hi, I am Leena. I started Park Labs because small businesses in USA were paying thousands for a simple website. Now YOU can build it yourself — simple, affordable, human. I personally review your website because your business matters to me.</p>
+<p style="font-family:cursive;font-size:30px;color:#FFD700">lienad</p>
+<p style="color:#888">Founder, Park Labs • deokarleena29@gmail.com</p>
+</div>
+
+<div class="section white" style="padding-top:10px">
+<div class="policy"><h3>Yearly Membership - $590 / Year</h3><p>Yearly Membership is $590 per year. You get full access for 12 months from payment date, including all Business features, all 15 templates, online store,
