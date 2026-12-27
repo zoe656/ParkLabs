@@ -10,21 +10,19 @@ body{background:#000;color:#fff}
 a{text-decoration:none}
 .top{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:auto}
 .logo{font-size:26px;font-weight:900}.logo span{color:#7C3AED}
-.btn{background:#7C3AED;color:#fff;padding:12px 22px;border-radius:10px;font-weight:900;display:inline-block;border:none;cursor:pointer}
+.btn{background:#7C3AED;color:#fff;padding:14px 24px;border-radius:10px;font-weight:900;display:inline-block;border:none;cursor:pointer}
 .btn-white{background:#fff;color:#000}
-.btn-gold{background:#FFD700;color:#000}
 .hero{text-align:center;padding:50px 20px}
 .hero h1{font-size:42px;line-height:1.2}.hero h1 span{color:#7C3AED}
 .hero p{color:#ccc;max-width:700px;margin:15px auto}
 .offer{background:#FFD700;color:#000;text-align:center;padding:25px 20px}
-.offer h2{font-size:24px}
 .builder{background:#fff;color:#000;padding:40px 20px}
 .wrap{max-width:1100px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:25px}
 @media(max-width:800px){.wrap{grid-template-columns:1fr}.hero h1{font-size:32px}}
 label{font-weight:900;font-size:14px;display:block;margin:15px 0 5px}
-input,select,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;font-size:15px}
+input,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;font-size:15px}
 .templates{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
-.tpl{border:2px solid #eee;border-radius:12px;padding:12px;text-align:center;cursor:pointer;font-size:13px;font-weight:bold}
+.tpl{border:2px solid #eee;border-radius:12px;padding:10px;text-align:center;cursor:pointer;font-size:13px;font-weight:bold}
 .tpl.active{border-color:#7C3AED;background:#F5F0FF}
 .tpl img{width:100%;height:70px;object-fit:cover;border-radius:8px}
 .colors{display:flex;gap:10px}
@@ -32,24 +30,32 @@ input,select,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radiu
 .color.active{border-color:#000}
 .preview{border:2px solid #7C3AED;border-radius:16px;overflow:hidden;background:#fff;position:sticky;top:20px}
 .preview-head{padding:20px;text-align:center;color:#fff}
-.preview-head h2{font-size:26px}
 .preview-body{padding:20px;text-align:center;color:#333}
-.preview-body img{width:100%;height:180px;object-fit:cover;border-radius:12px}
+.preview-body img{width:100%;height:200px;object-fit:cover;border-radius:12px}
 .section{padding:50px 20px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1100px;margin:25px auto}
-@media(max-width:800px){.grid{grid-template-columns:1fr}}
+.section h2{font-size:32px;margin-bottom:10px}
+/* LONG SINGLE PAGE - ONE BELOW OTHER - LARGE PIC */
+.big-list{max-width:900px;margin:30px auto;text-align:left}
+.big-card{background:#111;border:1px solid #333;border-radius:20px;overflow:hidden;margin-bottom:35px}
+.big-card img{width:100%;height:420px;object-fit:cover;display:block}
+.big-card-body{padding:28px}
+.big-card-body h3{font-size:26px}
+.big-card-body p{color:#ccc;font-size:16px;margin:12px 0 18px;line-height:1.6}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1100px;margin:25px auto}
+@media(max-width:800px){.grid3{grid-template-columns:1fr}.big-card img{height:260px}}
 .card{background:#111;border:1px solid #333;border-radius:16px;padding:22px;text-align:left}
-.card h3{margin-bottom:8px}.card p{color:#ccc;font-size:14px}
+.card p{color:#ccc;font-size:14px;margin-top:8px}
 .white{background:#fff;color:#000}.white p{color:#555}
 .price{background:#f9f9f9;border:1px solid #ddd;border-radius:16px;padding:25px}
 .price-featured{border:3px solid #7C3AED}
 .policy{background:#f9f9f9;border:1px solid #ddd;border-radius:12px;padding:20px;text-align:left;max-width:900px;margin:15px auto;color:#444;font-size:14px;line-height:1.7}
+.founder-photo{width:220px;height:220px;border-radius:50%;border:4px dashed #7C3AED;display:flex;align-items:center;justify-content:center;margin:20px auto;background:#222;color:#ccc;text-align:center;padding:20px;font-weight:bold}
 footer{background:#111;padding:40px 20px;text-align:center;color:#ccc}
 </style>
 </head>
 <body>
 
-<div class="top"><div class="logo">Park <span>Labs</span></div><div><a href="#builder" style="color:#fff;margin:0 10px">Builder</a><a href="#pricing" style="color:#fff;margin:0 10px">Pricing</a></div><a href="#builder" class="btn">Start Free</a></div>
+<div class="top"><div class="logo">Park <span>Labs</span></div><div><a href="#builder" style="color:#fff;margin:0 10px">Builder</a><a href="#templates" style="color:#fff;margin:0 10px">Templates</a><a href="#pricing" style="color:#fff;margin:0 10px">Pricing</a></div><a href="#builder" class="btn">Start Free</a></div>
 
 <div class="hero">
 <p style="background:#FFD700;color:#000;display:inline-block;padding:6px 14px;border-radius:20px;font-weight:900;font-size:13px">★ TRUSTED BY 1000+ SMALL BUSINESSES IN USA</p>
@@ -62,76 +68,104 @@ footer{background:#111;padding:40px 20px;text-align:center;color:#ccc}
 
 <div class="offer">
 <h2>🎁 THIS MONTH: GET 300 FREE CREDIT POINTS</h2>
-<p style="font-weight:bold;margin:8px 0">Sign up now and get 300 Free Credit Points in your Park Labs account. Use for templates & premium features.</p>
+<p style="font-weight:bold;margin:8px 0">Sign up now and get 300 Free Credit Points. Use for templates & premium features.</p>
 <p style="font-size:13px">Credit Points are not cash • No cash value • Cannot be withdrawn • New customers only • Expires end of this month</p>
 <a href="#builder" class="btn" style="background:#000;margin-top:10px">Claim My 300 Free Credit Points →</a>
 </div>
 
-<!-- BUILDER - CUSTOMER BUILDS OWN WEBSITE -->
 <div class="builder" id="builder">
 <div style="text-align:center"><h2 style="font-size:32px">Try The Builder Now — Build Your Website Yourself 👇</h2><p style="color:#555">Step 1: Pick Template → Step 2: Type Your Details → Step 3: See Live Preview → Step 4: Publish</p></div>
 <div class="wrap" style="margin-top:25px">
-
 <div>
 <label>1. Choose Your Business Template</label>
 <div class="templates" id="tplList"></div>
-
 <label>2. Your Business Name</label>
-<input id="bizName" placeholder="e.g. Sharma Salon" value="My Beautiful Business" oninput="updatePreview()">
-
+<input id="bizName" value="My Beautiful Business" oninput="updatePreview()">
 <label>3. Your Tagline / What You Do</label>
-<input id="tagline" placeholder="e.g. Best Haircut in Town" value="We make customers happy every day" oninput="updatePreview()">
-
+<input id="tagline" value="We make customers happy every day" oninput="updatePreview()">
 <label>4. Your City</label>
-<input id="city" placeholder="e.g. New York" value="New York" oninput="updatePreview()">
-
+<input id="city" value="New York" oninput="updatePreview()">
 <label>5. Your WhatsApp Number</label>
-<input id="phone" placeholder="e.g. +1 1234567890" value="+1 1234567890" oninput="updatePreview()">
-
+<input id="phone" value="+1 1234567890" oninput="updatePreview()">
 <label>6. Pick Your Website Colour</label>
 <div class="colors">
 <div class="color active" style="background:#7C3AED" onclick="setColor('#7C3AED',this)"></div>
 <div class="color" style="background:#E91E63" onclick="setColor('#E91E63',this)"></div>
 <div class="color" style="background:#009688" onclick="setColor('#009688',this)"></div>
 <div class="color" style="background:#FF9800" onclick="setColor('#FF9800',this)"></div>
-<div class="color" style="background:#000000" onclick="setColor('#000000',this)"></div>
+<div class="color" style="background:#000" onclick="setColor('#000000',this)"></div>
 </div>
-
 <label>7. About Your Business</label>
 <textarea id="about" rows="3" oninput="updatePreview()">Welcome! We love our customers and give best quality service at best price. Visit us today!</textarea>
-
 <button class="btn" style="width:100%;margin-top:20px;font-size:18px" onclick="publishSite()">🚀 Publish My Website →</button>
 <p id="publishMsg" style="color:green;font-weight:bold;text-align:center;margin-top:10px"></p>
 <p style="text-align:center;color:#777;font-size:13px;margin-top:10px">Free preview. To publish live, choose Pro $12/mo or Yearly $590 below.</p>
 </div>
-
 <div>
 <p style="text-align:center;font-weight:900;margin-bottom:10px">🔴 LIVE PREVIEW — This is how YOUR website will look</p>
 <div class="preview">
 <div class="preview-head" id="prevHead"><h2 id="prevName">My Beautiful Business</h2><p id="prevTag">We make customers happy every day</p></div>
 <div class="preview-body">
-<img id="prevImg" src="salon.jpg">
+<img id="prevImg" src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=900&q=80">
 <h3 id="prevBiz" style="color:#000;margin:12px 0">Welcome to My Beautiful Business</h3>
 <p id="prevAbout">Welcome! We love our customers and give best quality service at best price. Visit us today!</p>
 <p style="margin:12px 0">📍 <span id="prevCity">New York</span> • 📞 <span id="prevPhone">+1 1234567890</span></p>
 <a class="btn" id="prevBtn" href="#" onclick="return false">Book / Order on WhatsApp →</a>
-<p style="font-size:12px;color:#888;margin-top:10px">Made with Park Labs • Build Your Own Website</p>
+<p style="font-size:12px;color:#888;margin-top:10px">Made with Park Labs</p>
 </div>
 </div>
 </div>
-
 </div>
 </div>
 
 <div class="section">
 <h2>Why Customers Build On Park Labs?</h2>
-<div class="grid">
-<div class="card"><h3>01. YOU Build — No Code Needed</h3><p>If you can use a phone, you can build it. Drag, type, publish. No developer needed.</p></div>
+<div class="grid3">
+<div class="card"><h3>01. YOU Build — No Code Needed</h3><p>If you can use a phone, you can build it. No developer needed.</p></div>
 <div class="card"><h3>02. 15 Premium Templates</h3><p>Real Estate, Dentist, Salon, Boutique, Cafe, Restaurant, Yoga, Meditation, Music, Dance, Home Food + more.</p></div>
-<div class="card"><h3>03. 300 Free Credit Points</h3><p>Get 300 Free Credit Points to try premium features. Credit Points are not cash. No cash value.</p></div>
-<div class="card"><h3>04. Yearly Plan — $590 / Year</h3><p>One price for full year. All features + Priority support + Free updates.</p></div>
-<div class="card"><h3>05. Founder Review — Leena Checks</h3><p>Leena personally reviews YOUR website before you go live. Design ✓ Mobile ✓ Ready ✓</p></div>
-<div class="card"><h3>06. Publish In 30 Minutes</h3><p>Build yourself, preview live, publish fast. Looks perfect on mobile.</p></div>
+<div class="card"><h3>03. 300 Free Credit Points</h3><p>Get 300 Free Credit Points to try premium features. Credit Points are not cash.</p></div>
+<div class="card"><h3>04. Yearly Plan — $590 / Year</h3><p>One price for full year. All features + Priority support.</p></div>
+<div class="card"><h3>05. Founder Review — Liena Checks</h3><p>Liena personally reviews YOUR website before you go live.</p></div>
+<div class="card"><h3>06. Publish In 30 Minutes</h3><p>Build yourself, preview live, publish fast. Perfect on mobile.</p></div>
+</div>
+</div>
+
+<!-- 15 TEMPLATES - LARGE - ONE BELOW OTHER - LONG SINGLE PAGE -->
+<div class="section" id="templates">
+<h2>Choose Your Business — 15 Templates</h2>
+<p style="color:#ccc">Scroll down — one big creative ad below the other. Pick one, make it yours.</p>
+<div class="big-list">
+
+<div class="big-card"><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=80"><div class="big-card-body"><h3>01. Real Estate — Sell More Homes. Faster.</h3><p>Houses, Agents & Property Listings. Show your best properties with big photos, prices, and WhatsApp enquiry button. Customers call you directly.</p><a href="#builder" class="btn">Build My Real Estate Website →</a></div></div>
+
+<div class="big-card"><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1200&q=80"><div class="big-card-body"><h3>02. Dentist Clinic — More Patients.</h3><p>Dental care, implants & smile design. Show treatments, before-after, and easy appointment booking. Patients trust you instantly.</p><a href="#builder" class="btn">Build My Clinic Website →</a></div></div>
+
+<div class="big-card"><img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1200&q=80"><div class="big-card-body"><h3>03. House Builder — Show Projects, Win Clients.</h3><p>Custom homes & building services. Show your completed projects, site photos, and get new site visit enquiries.</p><a href="#builder" class="btn">Build My Builder Website →</a></div></div>
+
+<div class="big-card"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1200&q=80"><div class="big-card-body"><h3>04. Salon — Fill Your Chairs Every Day.</h3><p>Hair styling & beauty services. Show services, price list, gallery, and one-tap booking on WhatsApp.</p><a href="#builder" class="btn">Build My Salon Website →</a></div></div>
+
+<div class="big-card"><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=1200&q=80"><div class="big-card-body"><h3>05. Beautician — More Clients.</h3><p>Skincare, facials & treatments. Show bridal packages, glow-up gallery, and booking form.</p><a href="#builder" class="btn">Build My Beautician Website →</a></div></div>
+
+<div class="big-card"><img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1200&q=80"><div class="big-card-body"><h3>06. Boutique — Sell Online.</h3><p>Clothing, accessories & new arrivals. Show your latest collection like a fashion magazine and take orders on WhatsApp.</p><a href="#builder" class="btn">Build My Boutique Website →</a></div></div>
+
+<div class="big-card"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1200&q=80"><div class="big-card-body"><h3>07. Cafe — Menu, Location, Reviews.</h3><p>Fresh coffee, pastries & cozy seating. Show your menu, photos, and Google location. Customers find you easily.</p><a href="#builder" class="btn">Build My Cafe Website →</a></div></div>
+
+<div class="big-card"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&q=80"><div class="big-card-body"><h3>08. Restaurant — More Orders.</h3><p>Dine-in meals & signature dishes. Full menu, table booking, and delivery button in one page.</p><a href="#builder" class="btn">Build My Restaurant Website →</a></div></div>
+
+<div class="big-card"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&q=80"><div class="big-card-body"><h3>09. Home Food / Takeaway — Homemade Food. Online Orders.</h3><p>Fresh home-style meals, delivered. Daily menu, tiffin plans, and WhatsApp orders — super simple.</p><a href="#builder" class="btn">Build My Food Website →</a></div></div>
+
+<div class="big-card"><img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=1200&q=80"><div class="big-card-body"><h3>10. Yoga Classes — Full Mats.</h3><p>Beginner to advanced sessions. Show batches, fees, trainer photo, and trial class booking.</p><a href="#builder" class="btn">Build My Yoga Website →</a></div></div>
+
+<div class="big-card"><img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=1200&q=80"><div class="big-card-body"><h3>11. Meditation — Calm Mind. Full Classes.</h3><p>Mindfulness & guided sessions. Calm design, retreats, and easy sign-up.</p><a href="#builder" class="btn">Build My Meditation Website →</a></div></div>
+
+<div class="big-card"><img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=1200&q=80"><div class="big-card-body"><h3>12. Music Classes — More Students.</h3><p>Piano, guitar & lessons for all levels. Show courses, demo class video, and fees.</p><a href="#builder" class="btn">Build My Music Website →</a></div></div>
+
+<div class="big-card"><img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=1200&q=80"><div class="big-card-body"><h3>13. Dance Academy — Full Classes.</h3><p>Classes, choreography & performances. Show styles, batches, and admission form.</p><a href="#builder" class="btn">Build My Dance Website →</a></div></div>
+
+<div class="big-card"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=1200&q=80"><div class="big-card-body"><h3>14. Salon Business — Premium Clients.</h3><p>Grow your salon & client experience. Premium look, services, and franchise enquiry.</p><a href="#builder" class="btn">Build My Salon Website →</a></div></div>
+
+<div class="big-card"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200&q=80"><div class="big-card-body"><h3>15. Online Shop — Sell Anything Online.</h3><p>Fashion, products & easy delivery. 24/7. Products, cart, and WhatsApp checkout.</p><a href="#builder" class="btn">Build My Online Shop →</a></div></div>
+
 </div>
 </div>
 
@@ -143,26 +177,95 @@ footer{background:#111;padding:40px 20px;text-align:center;color:#ccc}
 <div class="price" style="width:230px"><h3>Business - $29 / Month</h3><p>Everything in Pro<br>Online Store + Payments<br>Priority Support</p><p style="background:#FFF3CD;padding:8px;border-radius:8px;font-weight:bold;font-size:13px">🎁 300 FREE Credit Points</p><a href="#builder" class="btn">Start Business</a></div>
 <div class="price" style="width:230px;background:#000;color:#fff"><h3 style="color:#fff">YEARLY - $590 / Year</h3><p>Everything in Business<br>Full Year Access<br>1 Year Premium Support<br>Free Domain Help</p><p style="background:#FFF3CD;color:#000;padding:8px;border-radius:8px;font-weight:bold;font-size:13px">🎁 300 FREE Credit Points</p><a href="#builder" class="btn">Get Yearly $590 →</a><p><b style="color:#FFD700">BEST VALUE • SAVE $258</b></p></div>
 </div>
-
 <div style="background:#7C3AED;color:#fff;border-radius:16px;padding:30px;max-width:900px;margin:20px auto">
 <p style="color:#FFD700;font-weight:900">⭐ UNIQUE ADDON - ONLY ON PARK LABS</p>
-<h2 style="color:#fff">Leena Will Personally Review YOUR Website Before You Publish</h2>
+<h2 style="color:#fff">Liena Will Personally Review YOUR Website Before You Publish</h2>
 <p>Wix, Shopify give you a robot. Park Labs gives you a human — the Founder herself.</p>
-<div style="background:#000;border-radius:12px;padding:20px;margin-top:15px"><h3>Founder Review Addon - Only $49 One-Time</h3><p style="color:#ccc">Personal video review + 5 fixes + 300 Free Credit Points.</p><a href="#builder" class="btn btn-white">Add Founder Review - $49 →</a><p style="color:#888;font-size:13px;margin-top:8px">Only 20 reviews per month — Leena reviews personally.</p></div>
+<div style="background:#000;border-radius:12px;padding:20px;margin-top:15px"><h3>Founder Review Addon - Only $49 One-Time</h3><p style="color:#ccc">Personal video review + 5 fixes + 300 Free Credit Points.</p><a href="#builder" class="btn btn-white">Add Founder Review - $49 →</a><p style="color:#888;font-size:13px;margin-top:8px">Only 20 reviews per month — Liena reviews personally.</p></div>
 </div>
-
 <h3>Pay Safely With Any Card</h3><p>Debit Card, Credit Card (Visa, Mastercard, RuPay, Amex), UPI, Net Banking, PayPal.</p>
 <div style="margin-top:12px"><span style="background:#003087;color:#fff;padding:12px 18px;border-radius:8px;display:inline-block;margin:5px;font-weight:900">PayPal</span><span style="background:#635BFF;color:#fff;padding:12px 18px;border-radius:8px;display:inline-block;margin:5px;font-weight:900">Stripe - Card</span><span style="background:#0A2540;color:#fff;padding:12px 18px;border-radius:8px;display:inline-block;margin:5px;font-weight:900">Cashfree - Card / UPI</span><span style="background:#072654;color:#fff;padding:12px 18px;border-radius:8px;display:inline-block;margin:5px;font-weight:900">Razorpay - Card / UPI</span></div>
 </div>
 
 <div class="section">
 <h2>Meet Your Founder</h2>
-<img src="founder.jpg" style="width:170px;height:170px;border-radius:50%;object-fit:cover;border:4px solid #7C3AED">
-<h3 style="margin-top:12px">Leena Deokar</h3>
-<p style="color:#ccc;max-width:650px;margin:12px auto">Hi, I am Leena. I started Park Labs because small businesses in USA were paying thousands for a simple website. Now YOU can build it yourself — simple, affordable, human. I personally review your website because your business matters to me.</p>
-<p style="font-family:cursive;font-size:30px;color:#FFD700">lienad</p>
+<!-- SPACE FOR YOUR PHOTO - Replace the link below with your photo later, or upload founder.jpg in GitHub and change src to founder.jpg -->
+<div class="founder-photo">YOUR PHOTO HERE<br><span style="font-size:13px;font-weight:normal">Add your photo<br>in this circle</span></div>
+<h3 style="margin-top:12px">Liena</h3>
+<p style="color:#ccc;max-width:650px;margin:12px auto">Hi, I am Liena. I started Park Labs because small businesses in USA were paying thousands for a simple website. Now YOU can build it yourself — simple, affordable, human. I personally review your website because your business matters to me.</p>
+<p style="font-family:cursive;font-size:30px;color:#FFD700">liena</p>
 <p style="color:#888">Founder, Park Labs • deokarleena29@gmail.com</p>
 </div>
 
 <div class="section white" style="padding-top:10px">
-<div class="policy"><h3>Yearly Membership - $590 / Year</h3><p>Yearly Membership is $590 per year. You get full access for 12 months from payment date, including all Business features, all 15 templates, online store,
+<div class="policy"><h3>Yearly Membership - $590 / Year</h3><p>Yearly Membership is $590 per year. Full access for 12 months, all Business features, all 15 templates, online store, priority support. Auto-renews unless you cancel by emailing deokarleena29@gmail.com before renewal. Non-refundable once purchased. Try Free Starter before buying Yearly.</p></div>
+<div class="policy"><h3>300 Free Credit Points - Terms</h3><p>New customers get 300 Free Credit Points this month only. Credit Points are not cash, no cash value, cannot be withdrawn, transferred, or exchanged for cash. Only for templates and premium features inside Park Labs. Expire end of this month. One time per customer per email.</p></div>
+<div class="policy"><h3>Refund Policy - No Refund</h3><p>All payments non-refundable. Pro $12/mo, Business $29/mo, Yearly $590/year, Founder Review $49 are non-refundable. Try Free Starter before you pay. For issues email deokarleena29@gmail.com.</p></div>
+<div class="policy"><h3>Privacy Policy</h3><p>We collect only name, email, payment details needed. We do not sell your info. Payments by PayPal, Stripe, Cashfree, Razorpay. We do not store card numbers.</p></div>
+<div class="policy"><h3>Terms of Service</h3><p>Use builder for legal business only. You are responsible for content you publish. No illegal, harmful, misleading content. Prices in USD.</p></div>
+<div class="policy"><h3>Contact & About Us</h3><p>Park Labs is a DIY website builder for small businesses in USA. Founder: Liena. Email: deokarleena29@gmail.com. Location: Virar, Maharashtra, India - Serving USA Customers Online.</p></div>
+</div>
+
+<footer>
+<div style="font-size:28px;font-weight:900;color:#fff">Park <span style="color:#7C3AED">Labs</span></div>
+<p>Build Your Website Your Way Today • Made for USA</p>
+<p style="margin:10px 0">Instagram • X • LinkedIn • YouTube</p>
+<p style="font-weight:900;color:#fff">WE ACCEPT: PayPal | Stripe | Cashfree | Razorpay | VISA | Mastercard | UPI</p>
+<p style="font-size:13px">Secure Payments — 100% Safe & Encrypted</p>
+<p style="margin-top:12px">© 2026 Park Labs All Rights Reserved.</p>
+</footer>
+
+<script>
+var templates=[
+{name:"Real Estate",img:"https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80"},
+{name:"Dentist",img:"https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&q=80"},
+{name:"Builder",img:"https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=800&q=80"},
+{name:"Salon",img:"https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800&q=80"},
+{name:"Beautician",img:"https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=800&q=80"},
+{name:"Boutique",img:"https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&q=80"},
+{name:"Cafe",img:"https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&q=80"},
+{name:"Restaurant",img:"https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80"},
+{name:"Home Food",img:"https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&q=80"},
+{name:"Yoga",img:"https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&q=80"},
+{name:"Meditation",img:"https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80"},
+{name:"Music",img:"https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=800&q=80"},
+{name:"Dance",img:"https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=800&q=80"},
+{name:"Salon Business",img:"https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=800&q=80"},
+{name:"Online Shop",img:"https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"}];
+var curImg=templates[3].img;
+var list=document.getElementById("tplList");
+templates.forEach(function(t,i){
+var d=document.createElement("div");
+d.className="tpl"+(i==3?" active":"");
+d.innerHTML='<img src="'+t.img+'"><br>'+t.name;
+d.onclick=function(){
+document.querySelectorAll(".tpl").forEach(function(x){x.classList.remove("active")});
+d.classList.add("active"); curImg=t.img; updatePreview();
+};
+list.appendChild(d);
+});
+function setColor(c,el){
+document.querySelectorAll(".color").forEach(function(x){x.classList.remove("active")});
+el.classList.add("active");
+document.getElementById("prevHead").style.background=c;
+document.getElementById("prevBtn").style.background=c;
+}
+function updatePreview(){
+document.getElementById("prevName").innerText=document.getElementById("bizName").value||"My Business";
+document.getElementById("prevTag").innerText=document.getElementById("tagline").value;
+document.getElementById("prevBiz").innerText="Welcome to "+(document.getElementById("bizName").value||"My Business");
+document.getElementById("prevAbout").innerText=document.getElementById("about").value;
+document.getElementById("prevCity").innerText=document.getElementById("city").value;
+document.getElementById("prevPhone").innerText=document.getElementById("phone").value;
+document.getElementById("prevImg").src=curImg;
+}
+function publishSite(){
+var n=document.getElementById("bizName").value||"My Business";
+document.getElementById("publishMsg").innerText="🎉 Congratulations! Your website '"+n+"' preview is ready! Choose Pro or Yearly below to publish it LIVE.";
+document.getElementById("publishMsg").scrollIntoView({behavior:"smooth"});
+}
+setColor("#7C3AED",document.querySelector(".color"));
+updatePreview();
+</script>
+</body>
+</html>
