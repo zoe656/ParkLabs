@@ -218,7 +218,7 @@ WhatsApp / Facebook / Twitter / <a href="https://www.instagram.com/" target="_bl
 <div style="font-size:28px;font-weight:900;color:#fff">Park <span style="color:#7C3AED">Labs</span></div>
 <p>Build Your Website Your Way Today • Made for USA</p>
 <p style="margin:10px 0">Instagram • X • LinkedIn • YouTube</p>
-<p style="font-weight:900;color:#fff">WE ACCEPT: Stripe | Dodo | Razorpay | VISA | Mastercard | UPI</p>
+<p style="font-weight:900;color:#fff">WE ACCEPT: Stripe | Dodo | Razorpay | VISA | Mastercard | </p>
 <p style="font-size:13px">Secure Payments — 100% Safe & Encrypted</p>
 <p style="margin-top:12px">© 2026 Park Labs All Rights Reserved.</p>
 </footer>
@@ -305,6 +305,40 @@ updatePreview();
 <p style="text-align:center;"><b>Wallets:</b> stripe | razorpay|Dodo</p>
 <p style="text-align:center;">100% Safe & Encrypted. Card details NOT stored by ParkLabs.</p>
 </section>
+
+ <!-- ===== PAY WITH CARD - BANK SELECT ===== -->
+<div style="max-width:500px; margin:30px auto; background:#fff; border:1px solid #ddd; border-radius:16px; padding:25px; font-family:Arial;">
+  <h2 style="text-align:center; margin:0;">💳 Pay With Card</h2>
+  <p style="text-align:center; font-size:13px; color:#666;">Secure Payment via Stripe | Dodo | Razorpay</p>
+
+  <label><b>1. Select Card Type</b></label><br>
+  <div style="display:flex; gap:10px; margin:8px 0 15px;">
+    <label style="flex:1; border:2px solid #635bff; border-radius:10px; padding:12px; text-align:center;"><input type="radio" name="cardtype" checked> <b>Debit Card</b></label>
+    <label style="flex:1; border:2px solid #ddd; border-radius:10px; padding:12px; text-align:center;"><input type="radio" name="cardtype"> <b>Credit Card</b></label>
+  </div>
+
+  <label><b>2. Select Your Bank</b></label><br>
+  <select style="width:100%; padding:13px; margin:8px 0 15px; border:1px solid #ddd; border-radius:10px;">
+    <option>Select Bank...</option>
+    <optgroup label="India Banks"><option>HDFC Bank</option><option>ICICI Bank</option><option>State Bank of India (SBI)</option><option>Axis Bank</option><option>Kotak Mahindra Bank</option><option>Punjab National Bank (PNB)</option><option>Bank of Baroda</option><option>Union Bank</option><option>Canara Bank</option><option>Yes Bank</option></optgroup>
+    <optgroup label="USA Banks"><option>Chase Bank</option><option>Bank of America</option><option>Wells Fargo</option><option>Citibank</option><option>US Bank</option><option>Capital One</option><option>American Express Bank</option><option>Discover Bank</option></optgroup>
+    <option>Other Bank</option>
+  </select>
+
+  <label><b>3. Select Gateway</b></label><br>
+  <select style="width:100%; padding:13px; margin:8px 0 15px; border:1px solid #ddd; border-radius:10px;"><option>Stripe (USA + India)</option><option>Dodo Payments (USA)</option><option>Razorpay (India)</option></select>
+
+  <label><b>4. Card Details</b></label><br>
+  <input type="text" placeholder="Card Number" style="width:100%; padding:13px; margin:8px 0 10px; border:1px solid #ddd; border-radius:10px; box-sizing:border-box;">
+  <input type="text" placeholder="Name on Card" style="width:100%; padding:13px; margin:0 0 10px; border:1px solid #ddd; border-radius:10px; box-sizing:border-box;">
+  <div style="display:flex; gap:10px;">
+    <input type="text" placeholder="MM / YY" style="flex:1; padding:13px; border:1px solid #ddd; border-radius:10px;">
+    <input type="password" placeholder="CVV" maxlength="4" style="flex:1; padding:13px; border:1px solid #ddd; border-radius:10px;">
+  </div>
+  <button onclick="alert('You will be redirected to Secure Gateway')" style="width:100%; background:#635bff; color:#fff; border:none; padding:15px; border-radius:10px; font-size:17px; font-weight:bold; margin-top:18px;">Pay Securely Now 🔒</button>
+  <p style="text-align:center; font-size:12px; color:#888;">🔒 100% Safe • Card details NOT stored by ParkLabs</p>
+</div>
+<!-- ===== END PAY WITH CARD ===== --> 
 
 <!-- FAQ -->
 <section style="padding:30px 20px; max-width:900px; margin:auto; font-family:Arial;">
