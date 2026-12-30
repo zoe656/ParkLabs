@@ -180,6 +180,9 @@ input,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;
 <h2 style="color:#fff">Liena Will Personally Review YOUR Website Before You Publish</h2>
 <p>Wix, Shopify give you a robot. Park Labs gives you a human — the Founder herself.</p>
 <div style="background:#000;border-radius:12px;padding:20px;margin-top:15px"><h3>Founder Review Addon - Only $49 One-Time</h3><p style="color:#ccc">Personal video review + 5 fixes + 300 Free Credit Points.</p><a href="#builder" class="btn btn-white">Add Founder Review - $49 →</a><p style="color:#888;font-size:13px;margin-top:8px">Only 20 reviews per month — Liena reviews personally.</p></div>
+182  <div style="background:#000...">Founder Review...
+183  <div style="text-align:center..."> YOUR 4 BUTTONS
+184  </div>
 </div>
 <h3>Pay Safely With Any Card</h3><p>Debit Card, Credit Card (Visa, Mastercard, RuPay, Amex), UPI, Net Banking.</p>
 <div style="margin-top:12px"><span style="background:#003087;color:#fff;padding:12px 18px;border-radius:8px;display:inline-block;margin:5px;font-weight:900">PayPal</span><span style="background:#635BFF;color:#fff;padding:12px 18px;border-radius:8px;display:inline-block;margin:5px;font-weight:900">Stripe - Card</span><span style="background:#0A2540;color:#fff;padding:12px 18px;border-radius:8px;display:inline-block;margin:5px;font-weight:900">Cashfree - Card / UPI</span><span style="background:#072654;color:#fff;padding:12px 18px;border-radius:8px;display:inline-block;margin:5px;font-weight:900">Razorpay - Card / UPI</span></div>
@@ -415,6 +418,23 @@ updatePreview();
   </form>
 </div>
 <!-- ===== END ===== -->
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script>
+function payParkLabs(amount, planName){
+  var options = {
+    "key": "rzp_live_UH35JOYXsrunih",
+    "amount": amount * 100,
+    "currency": "USD",
+    "name": "Park Labs",
+    "description": planName,
+    "handler": function(response){
+      alert("Payment Successful! ID: " + response.razorpay_payment_id);
+    }
+  };
+  var rzp = new Razorpay(options);
+  rzp.open();
+}
+</script>
 <!-- ===== PARK LABS - AT THE END - CENTERED ===== -->
 <div style="text-align:center; padding:30px 15px; background:#0b1220; color:#fff; font-family:Arial;">
   <h2 style="margin:0; font-size:32px;">Park <span style="color:#818cf8;">Labs</span></h2>
